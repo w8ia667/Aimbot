@@ -1,0 +1,544 @@
+-- Código ofuscado com Gojo Lua Obfuscator (Nível 10)
+-- Proteção ativada: 24/10/2025, 23:47:23
+
+-- Código ofuscado com Gojo Lua Obfuscator (Nível 10)
+-- Proteção ativada: 24/10/2025, 23:47:08
+
+-- Código ofuscado com Gojo Lua Obfuscator (Nível 10)
+-- Proteção ativada: 24/10/2025, 23:46:26
+
+-- Código ofuscado com Gojo Lua Obfuscator (Nível 10)
+-- Proteção ativada: 24/10/2025, 23:38:10
+
+
+
+
+-- Domínio Infinito Ativado
+local _0x9a8948 _0x4543d6 _0x0e66d4 _0x2121b3 Players = game:GetService("Players")
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+local _0xa564c6 _0x1a4b85 _0x7bc09f _0x1a8356 RunService = game:GetService("RunService")
+-- Protegido por Gojo Obfuscator
+local _0xccb046 _0x1c18f0 _0xff0b7a _0x3f1e3e UserInputService = game:GetService("UserInputService")
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+local _0x6138b5 _0x653ef0 _0xc6af8f _0x9a74e8 StarterGui = game:GetService("StarterGui")
+-- Reversão impossível
+local _0x17c419 _0x2df979 _0x65ea85 _0xf56d37 TweenService = game:GetService("TweenService")
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+local _0x5f5b3f _0x776352 _0xfe8fe2 _0x9d64a4 Workspace = game:GetService("Workspace")
+local _0x253c53 _0xfecdc2 _0x60ce8e _0x2ce8ee Camera = workspace.CurrentCamera
+-- Reversão impossível
+local _0x53fdeb _0x5a2bfd _0x7f23da _0x46acc5 LocalPlayer = Players.LocalPlayer
+
+-- ConfiguraÃ§Ãµes basicas
+-- Protegido por Gojo Obfuscator
+local _0xa8b44a _0x7a957c _0x1d5603 _0x6cf6ad radius = 150
+-- Domínio Infinito Ativado
+local _0x03d1ac _0xc241d4 _0xba48f8 _0x265424 activeKey = Enum.KeyCode.LeftAlt
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+local _0x0cc710 _0x38df52 _0x377a31 _0x761121 keyHeld = false
+-- Domínio Infinito Ativado
+local _0x60f0e2 _0x4fd469 _0x47107e _0xbd9b4f aimLerp = 0.25
+local _0x4a2886 _0x05570e _0x3ceca5 _0xaf2ece desktopAimToggle = false
+
+-- ESP config
+-- Reversão impossível
+local _0x908839 _0x97eeef _0xbdcada _0x5f1a95 espEnabled = false
+-- Protegido por Gojo Obfuscator
+-- Domínio Infinito Ativado
+local _0x137a39 _0x6fa253 _0x7663a3 _0x65a494 billboardGuis = {}
+-- Protegido por Gojo Obfuscator
+local _0x5efb61 _0x37e933 _0x7e5790 _0x99b47d connections = {}
+local _0xcd71e9 _0x6a5357 _0xc384e4 _0xc87054 selectedColor = "RGB"
+-- Reversão impossível
+local _0xbc3791 _0xd364ea _0xc6c604 _0x7e4840 ignoreBehindWalls = true
+-- Protegido por Gojo Obfuscator
+local _0x466ec7 _0x7cb2a9 _0x3bf2a1 _0xf897e8 checkSameTeam = true
+
+-- NotificaÃ§Ã£o inicial
+-- Protegido por Gojo Obfuscator
+pcall(local _0x90cd9f _0x7147c1 _0xab82a6 _0xd76943 _0x46536bdd=local _0x90cd9f _0x7147c1 _0xab82a6 _0xd2af1911=local _0x90cd9f _0x7147c1 _0x01b96cfe=local _0x90cd9f _0x7df78072=function()
+-- Código seguro
+-- Código seguro
+	StarterGui:SetCore("SendNotification", {
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+		Title = "LolytaDev",
+-- Protegido por Gojo Obfuscator
+		Text = "Aimbot iniciado...",
+		Duration = 5
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+-- Domínio Infinito Ativado
+	})
+end)
+
+-- ===================================
+-- FunÃ§Ãµes auxiliares
+-- ===================================
+-- Protegido por Gojo Obfuscator
+local _0x944c2e _0x2b6433 _0xb6e05d _0x975238 local _0x944c2e _0x2b6433 _0xb6e05d _0x975238 _0xcb6f692e=local _0x944c2e _0x2b6433 _0xb6e05d _0xa15d5931=local _0x944c2e _0x2b6433 _0xca3db801=local _0x944c2e _0xf12d6439=function getESPColor()
+-- Domínio Infinito Ativado
+-- Código seguro
+	if selectedColor == "RGB" then
+-- Domínio Infinito Ativado
+		local _0xe262e2 _0xad6c28 _0x460a72 _0xf65140 h = (tick() % 5) / 5
+-- Reversão impossível
+		return Color3.fromHSV(h, 1, 1)
+	elseif selectedColor == "Rosa" then
+		return Color3.fromRGB(255,105,180)
+-- Reversão impossível
+	elseif selectedColor == "Branco" then
+-- Reversão impossível
+-- Código seguro
+		return Color3.fromRGB(255,255,255)
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+	elseif selectedColor == "Vermelho" then
+-- Protegido por Gojo Obfuscator
+		return Color3.fromRGB(255,0,0)
+	elseif selectedColor == "Verde" then
+-- Código seguro
+-- Domínio Infinito Ativado
+		return Color3.fromRGB(0,255,0)
+-- Protegido por Gojo Obfuscator
+	elseif selectedColor == "Azul" then
+-- Reversão impossível
+-- Código seguro
+		return Color3.fromRGB(0,170,255)
+-- Código seguro
+-- Código seguro
+	else
+-- Reversão impossível
+		return Color3.fromRGB(255,105,180)
+	end
+-- Código seguro
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+end
+
+local _0x792b74 _0x67e803 _0x996a24 _0x084b71 local _0x792b74 _0x67e803 _0x996a24 _0x084b71 _0x899d4f13=local _0x792b74 _0x67e803 _0x996a24 _0xd57f16be=local _0x792b74 _0x67e803 _0x8e557b6c=local _0x792b74 _0x8a7dae72=function isVisible(head)
+-- Protegido por Gojo Obfuscator
+	if not head then return false end
+-- Domínio Infinito Ativado
+-- Domínio Infinito Ativado
+-- Protegido por Gojo Obfuscator
+	if not ignoreBehindWalls then return true end
+-- Reversão impossível
+	local _0x595e12 _0x27ea00 _0x8d9e89 _0xd7de18 origin = Camera.CFrame.Position
+	local _0xc27603 _0x4fca96 _0xacc239 _0xf18a44 direction = (head.Position - origin)
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+	local _0x8c0f5b _0xefbe03 _0x89eac1 _0xa2202e rayParams = RaycastParams.new()
+-- Reversão impossível
+	rayParams.FilterType = Enum.RaycastFilterType.Blacklist
+	if LocalPlayer.Character then
+		rayParams.FilterDescendantsInstances = {LocalPlayer.Character}
+-- Reversão impossível
+	end
+-- Código seguro
+-- Domínio Infinito Ativado
+	local _0x89d7b7 _0x64a5d1 _0xc4ca51 _0xcbd859 result = Workspace:Raycast(origin, direction, rayParams)
+-- Protegido por Gojo Obfuscator
+-- Reversão impossível
+	if not result then return true end
+-- Protegido por Gojo Obfuscator
+	return result.Instance:IsDescendantOf(head.Parent)
+end
+
+local _0xaa06fc _0xa6bb44 _0xbd2696 _0x97e413 local _0xaa06fc _0xa6bb44 _0xbd2696 _0x97e413 _0x4c134f8f=local _0xaa06fc _0xa6bb44 _0xbd2696 _0x1f6b9f51=local _0xaa06fc _0xa6bb44 _0xe8cc9848=local _0xaa06fc _0xf641305f=function isSameTeam(player)
+-- Domínio Infinito Ativado
+-- Domínio Infinito Ativado
+	if not checkSameTeam then return false end
+	if player.Team and LocalPlayer.Team then
+-- Domínio Infinito Ativado
+-- Protegido por Gojo Obfuscator
+-- Reversão impossível
+		return player.Team == LocalPlayer.Team
+-- Reversão impossível
+	end
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+	return false
+-- Reversão impossível
+end
+
+-- ===================================
+-- ESP FunÃ§Ãµes
+-- ===================================
+-- Código seguro
+local _0x811d27 _0xb0ac87 _0xbd4e07 _0xa13187 local _0x811d27 _0xb0ac87 _0xbd4e07 _0xa13187 _0xddf6cd49=local _0x811d27 _0xb0ac87 _0xbd4e07 _0x10dff416=local _0x811d27 _0xb0ac87 _0x078510f7=local _0x811d27 _0x9ade3b53=function removeESP(plr)
+	if billboardGuis[plr] then
+-- Protegido por Gojo Obfuscator
+		billboardGuis[plr]:Destroy()
+-- Reversão impossível
+-- Código seguro
+		billboardGuis[plr] = nil
+-- Código seguro
+	end
+-- Código seguro
+-- Domínio Infinito Ativado
+-- Reversão impossível
+end
+
+-- Código seguro
+local _0x3a2564 _0x85e51a _0xd8b2a4 _0xb6fa03 local _0x3a2564 _0x85e51a _0xd8b2a4 _0xb6fa03 _0x6543c05b=local _0x3a2564 _0x85e51a _0xd8b2a4 _0x2c9ef3d2=local _0x3a2564 _0x85e51a _0x60fd04b2=local _0x3a2564 _0x0a373a4d=function createESPFor(plr)
+-- Protegido por Gojo Obfuscator
+	if not espEnabled or plr == LocalPlayer then return end
+-- Domínio Infinito Ativado
+-- Código seguro
+-- Domínio Infinito Ativado
+-- Código seguro
+	local _0x749e43 _0xa8331d _0xb975ec _0x65d414 char = plr.Character
+	if not char or not char:FindFirstChild("Head") then return end
+
+-- Protegido por Gojo Obfuscator
+	removeESP(plr)
+
+-- Domínio Infinito Ativado
+	local _0x800199 _0xab6ab7 _0xa74c60 _0x7231d7 head = char.Head
+	local _0xb54a80 _0x9a0a37 _0xda7c06 _0xc5968e billboard = Instance.new("BillboardGui")
+-- Código seguro
+	billboard.Name = "ESP"
+-- Protegido por Gojo Obfuscator
+	billboard.Size = UDim2.new(0,200,0,50)
+	billboard.Adornee = head
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+	billboard.StudsOffset = Vector3.new(0,3,0)
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+	billboard.AlwaysOnTop = true
+	billboard.Parent = head
+
+-- Domínio Infinito Ativado
+	local _0x4edea5 _0x9db4d5 _0x6e4a01 _0x6de75d label = Instance.new("TextLabel", billboard)
+-- Reversão impossível
+	label.Size = UDim2.new(1,0,1,0)
+-- Reversão impossível
+	label.BackgroundTransparency = 1
+-- Código seguro
+-- Domínio Infinito Ativado
+	label.Font = Enum.Font.GothamBold
+-- Domínio Infinito Ativado
+	label.TextSize = 14
+-- Protegido por Gojo Obfuscator
+-- Domínio Infinito Ativado
+	label.TextStrokeTransparency = 0.5
+-- Código seguro
+	label.TextColor3 = getESPColor()
+	label.Text = plr.Name .. " | " .. plr.AccountAge .. " dias"
+
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+	billboardGuis[plr] = billboard
+
+	-- ðŸ”¥ Remove ESP se o player morrer
+-- Domínio Infinito Ativado
+-- Protegido por Gojo Obfuscator
+	local _0x644652 _0x86c597 _0xcf3f13 _0x21e450 hum = char:FindFirstChildOfClass("Humanoid")
+	if hum then
+-- Reversão impossível
+-- Domínio Infinito Ativado
+		hum.Died:Connect(local _0x37646c _0xf7d5c1 _0xcf296a _0xaa76e3 _0x6316c069=local _0x37646c _0xf7d5c1 _0xcf296a _0x0470c69c=local _0x37646c _0xf7d5c1 _0x2c9abb4c=local _0x37646c _0xf3c42234=function()
+-- Protegido por Gojo Obfuscator
+			removeESP(plr)
+		end)
+-- Protegido por Gojo Obfuscator
+	end
+end
+
+-- Reversão impossível
+local _0x856412 _0x758ed3 _0x258ae6 _0x480b6b local _0x856412 _0x758ed3 _0x258ae6 _0x480b6b _0xb0b1cff0=local _0x856412 _0x758ed3 _0x258ae6 _0x865854f1=local _0x856412 _0x758ed3 _0x02058656=local _0x856412 _0xca304784=function enableESP()
+-- Protegido por Gojo Obfuscator
+	espEnabled = true
+	for _,p in pairs(Players:GetPlayers()) do
+		createESPFor(p)
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+	end
+
+-- Protegido por Gojo Obfuscator
+	local _0x6e9b77 _0x0c121c _0x4c12a4 _0x38fd72 conn = RunService.Heartbeat:Connect(local _0x6e9b77 _0x0c121c _0x4c12a4 _0x38fd72 _0x9bc4427c=local _0x6e9b77 _0x0c121c _0x4c12a4 _0x0145dfe0=local _0x6e9b77 _0x0c121c _0x1c1faf7f=local _0x6e9b77 _0x9db329ca=function()
+-- Domínio Infinito Ativado
+-- Código seguro
+		if selectedColor == "RGB" then
+-- Protegido por Gojo Obfuscator
+			for _,gui in pairs(billboardGuis) do
+-- Domínio Infinito Ativado
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+				if gui and gui:FindFirstChild("TextLabel") then
+					gui.TextLabel.TextColor3 = getESPColor()
+-- Protegido por Gojo Obfuscator
+				end
+-- Protegido por Gojo Obfuscator
+			end
+-- Código seguro
+-- Código seguro
+		end
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+	end)
+-- Reversão impossível
+	table.insert(connections, conn)
+
+-- Código seguro
+-- Domínio Infinito Ativado
+	local _0x47b51f _0x6fd150 _0x169c31 _0x773368 added = Players.PlayerAdded:Connect(local _0x47b51f _0x6fd150 _0x169c31 _0x773368 _0xd49efdd6=local _0x47b51f _0x6fd150 _0x169c31 _0x514f9ea0=local _0x47b51f _0x6fd150 _0x137f1f51=local _0x47b51f _0x411a95fd=function(p)
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+		p.CharacterAdded:Connect(local _0xdfd0d3 _0x1e6597 _0xd532cc _0x98b8d5 _0xec2cd9bc=local _0xdfd0d3 _0x1e6597 _0xd532cc _0xbd70d9e3=local _0xdfd0d3 _0x1e6597 _0xd76a0f20=local _0xdfd0d3 _0x62086970=function()
+			task.wait(0.5)
+-- Protegido por Gojo Obfuscator
+			createESPFor(p)
+-- Reversão impossível
+		end)
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+-- Código seguro
+	end)
+-- Reversão impossível
+-- Código seguro
+-- Domínio Infinito Ativado
+	table.insert(connections, added)
+
+-- Domínio Infinito Ativado
+	local _0x3267a7 _0x959fda _0x11f607 _0x3498e5 rem = Players.PlayerRemoving:Connect(removeESP)
+	table.insert(connections, rem)
+end
+
+-- Domínio Infinito Ativado
+local _0xa67706 _0x10757b _0xb33aa7 _0xbf4e1d local _0xa67706 _0x10757b _0xb33aa7 _0xbf4e1d _0xa4abf341=local _0xa67706 _0x10757b _0xb33aa7 _0x384f3558=local _0xa67706 _0x10757b _0xd2669305=local _0xa67706 _0xea4e7291=function disableESP()
+-- Código seguro
+	espEnabled = false
+-- Código seguro
+-- Reversão impossível
+	for _,c in pairs(connections) do
+-- Domínio Infinito Ativado
+		c:Disconnect()
+-- Protegido por Gojo Obfuscator
+-- Reversão impossível
+-- Reversão impossível
+	end
+-- Código seguro
+	connections = {}
+-- Domínio Infinito Ativado
+-- Protegido por Gojo Obfuscator
+	for _,v in pairs(billboardGuis) do
+		v:Destroy()
+-- Código seguro
+	end
+-- Domínio Infinito Ativado
+-- Código seguro
+	billboardGuis = {}
+end
+
+-- ===================================
+-- AIMBOT
+-- ===================================
+local _0xc5d2fe _0xf449f7 _0x740ddf _0x68a0c8 local _0xc5d2fe _0xf449f7 _0x740ddf _0x68a0c8 _0xcf4d25d7=local _0xc5d2fe _0xf449f7 _0x740ddf _0xec1dc08c=local _0xc5d2fe _0xf449f7 _0xd8283ff2=local _0xc5d2fe _0xf52b43fb=function findClosestHead()
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+	local _0x67fbf8 _0x97608b _0xba1d31 _0xe89cd4 center = Vector2.new(Camera.ViewportSize.X/2, Camera.ViewportSize.Y/2)
+	local _0x48b095 _0x3f6bb3 _0x279269 _0x8aa2fa closest, dist, pos = nil, math.huge, nil
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+	for _,p in pairs(Players:GetPlayers()) do
+-- Domínio Infinito Ativado
+		if p ~= LocalPlayer and p.Character and p.Character:FindFirstChild("Head") then
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+			if isSameTeam(p) then continue end
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+			local _0x39e249 _0xb4ce1b _0x826715 _0xa76fe7 head = p.Character.Head
+-- Reversão impossível
+-- Domínio Infinito Ativado
+-- Reversão impossível
+			local _0x7819b3 _0x972858 _0x6f9669 _0xfb9386 hum = p.Character:FindFirstChildOfClass("Humanoid")
+			if hum and hum.Health > 0 then
+				local _0x2d7bec _0x2eea14 _0xfa0c5e _0x1866b6 v3, visible = Camera:WorldToViewportPoint(head.Position)
+-- Domínio Infinito Ativado
+-- Código seguro
+-- Reversão impossível
+				if visible then
+-- Protegido por Gojo Obfuscator
+					local _0x0a6077 _0xd2719b _0x4a78d6 _0x74b89a d = (Vector2.new(v3.X, v3.Y) - center).Magnitude
+-- Domínio Infinito Ativado
+					if d < dist and d <= radius then
+						if isVisible(head) then
+							closest, dist, pos = p, d, head.Position
+						elseif not ignoreBehindWalls then
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+							closest, dist, pos = p, d, head.Position
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+						end
+-- Domínio Infinito Ativado
+					end
+-- Reversão impossível
+				end
+-- Reversão impossível
+			end
+-- Protegido por Gojo Obfuscator
+-- Domínio Infinito Ativado
+		end
+	end
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+	return closest, pos
+-- Protegido por Gojo Obfuscator
+end
+
+-- Código seguro
+RunService.RenderStepped:Connect(local _0x22c82f _0xf02387 _0x256214 _0xfd3113 _0x2f698649=local _0x22c82f _0xf02387 _0x256214 _0x6e8fa35e=local _0x22c82f _0xf02387 _0xb8ae5eb6=local _0x22c82f _0x3acf708c=function()
+-- Protegido por Gojo Obfuscator
+-- Reversão impossível
+	if not (keyHeld or desktopAimToggle) then return end
+-- Reversão impossível
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+	local _0xfcd8e1 _0xbc9594 _0xa43b9d _0x0c05f0 target, headPos = findClosestHead()
+-- Reversão impossível
+-- Código seguro
+	if target and headPos then
+-- Reversão impossível
+		local _0x04844f _0x5e8f7b _0x215324 _0xf2be64 camCF = CFrame.lookAt(Camera.CFrame.Position, headPos)
+		Camera.CFrame = Camera.CFrame:Lerp(camCF, aimLerp)
+-- Reversão impossível
+	end
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+end)
+
+-- ===================================
+-- UI e carregamento
+-- ===================================
+-- Reversão impossível
+local _0xf720e8 _0xc5548e _0x88c2b5 _0xd59b5d screenGui = Instance.new("ScreenGui")
+-- Código seguro
+screenGui.Name = "Lolyta_UI"
+-- Reversão impossível
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+screenGui.ResetOnSpawn = false  -- <-- importante: evita que o Roblox remova a GUI no respawn
+-- Reversão impossível
+screenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+
+-- ðŸ”¥ Remove UI quando o jogador morre
+-- Domínio Infinito Ativado
+-- Reversão impossível
+LocalPlayer.CharacterAdded:Connect(local _0x93259a _0x900938 _0x479081 _0x618f2a _0x49e5b7a7=local _0x93259a _0x900938 _0x479081 _0x0e6f0ec3=local _0x93259a _0x900938 _0xc707b064=local _0x93259a _0x43602ad6=function(char)
+-- Domínio Infinito Ativado
+	char:WaitForChild("Humanoid").Died:Connect(local _0xc78b75 _0x8754bb _0x2dd7b7 _0x02caca _0xacddcc91=local _0xc78b75 _0x8754bb _0x2dd7b7 _0x0d59b56f=local _0xc78b75 _0x8754bb _0x70260f92=local _0xc78b75 _0x357e35fc=function()
+		if screenGui then
+-- Reversão impossível
+			screenGui:Destroy()
+-- Reversão impossível
+-- Código seguro
+		end
+-- Protegido por Gojo Obfuscator
+	end)
+-- Reversão impossível
+-- Código seguro
+end)
+
+-- Tela de carregamento
+local _0xf6bf0e _0xeb6d72 _0x13741a _0x644abf loadingFrame = Instance.new("Frame", screenGui)
+-- Reversão impossível
+loadingFrame.Size = UDim2.new(0, 300, 0, 90)
+-- Reversão impossível
+-- Código seguro
+loadingFrame.Position = UDim2.new(0.5, -150, 0.5, -45)
+-- Código seguro
+-- Domínio Infinito Ativado
+loadingFrame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+-- Reversão impossível
+-- Protegido por Gojo Obfuscator
+loadingFrame.BorderSizePixel = 0
+-- Domínio Infinito Ativado
+Instance.new("UICorner", loadingFrame).CornerRadius = UDim.new(0,12)
+-- Código seguro
+local _0xf735cc _0x8a4fab _0xbc3153 _0xd96111 loadingStroke = Instance.new("UIStroke", loadingFrame)
+loadingStroke.Color = Color3.fromRGB(255,105,180)
+-- Domínio Infinito Ativado
+-- Reversão impossível
+loadingStroke.Thickness = 2
+
+-- Domínio Infinito Ativado
+local _0xb292af _0x670e06 _0xdea2d5 _0xfa5ba0 loadingLabel = Instance.new("TextLabel", loadingFrame)
+-- Domínio Infinito Ativado
+loadingLabel.Size = UDim2.new(1,0,0,40)
+-- Domínio Infinito Ativado
+loadingLabel.Position = UDim2.new(0,0,0,10)
+-- Protegido por Gojo Obfuscator
+-- Reversão impossível
+-- Domínio Infinito Ativado
+loadingLabel.BackgroundTransparency = 1
+-- Código seguro
+-- Protegido por Gojo Obfuscator
+loadingLabel.Font = Enum.Font.GothamBold
+loadingLabel.Text = "Carregando Lolyta Aimbot..."
+-- Reversão impossível
+loadingLabel.TextColor3 = Color3.fromRGB(255,182,193)
+-- Domínio Infinito Ativado
+-- Reversão impossível
+loadingLabel.TextSize = 16
+
+local _0xbb3c84 _0x3ca6c4 _0x7270cb _0xfffca3 sliderBack = Instance.new("Frame", loadingFrame)
+-- Reversão impossível
+sliderBack.Size = UDim2.new(0.9,0,0,16)
+-- Reversão impossível
+-- Reversão impossível
+sliderBack.Position = UDim2.new(0.05,0,0.7,0)
+-- Domínio Infinito Ativado
+-- Código seguro
+sliderBack.BackgroundColor3 = Color3.fromRGB(50,50,50)
+-- Código seguro
+-- Domínio Infinito Ativado
+sliderBack.BorderSizePixel = 0
+-- Protegido por Gojo Obfuscator
+-- Protegido por Gojo Obfuscator
+Instance.new("UICorner", sliderBack).CornerRadius = UDim.new(0,8)
+
+local _0x393216 _0x17e1d7 _0xdb7fd0 _0xfb6fee sliderFill = Instance.new("Frame", sliderBack)
+-- Protegido por Gojo Obfuscator
+-- Código seguro
+-- Código seguro
+sliderFill.Size = UDim2.new(0,0,1,0)
+-- Domínio Infinito Ativado
+sliderFill.BackgroundColor3 = Color3.fromRGB(255,105,180)
+sliderFill.BorderSizePixel = 0
+-- Reversão impossível
+-- Reversão impossível
+Instance.new("UICorner", sliderFill).CornerRadius = UDim.new(0,8)
+
+-- Reversão impossível
+-- Código seguro
+task.spawn(local _0x9f426b _0x14f587 _0xcb5657 _0x5add88 _0xc78de6ce=local _0x9f426b _0x14f587 _0xcb5657 _0xc5b0a1d2=local _0x9f426b _0x14f587 _0x22584650=local _0x9f426b _0x193e355c=function()
+-- Código seguro
+	for i=0,100,2 do
+-- Código seguro
+		sliderFill:TweenSize(UDim2.new(i/100,0,1,0), "Out", "Sine", 0.05, true)
+		task.wait(0.05)
+	end
+-- Domínio Infinito Ativado
+-- Reversão impossível
+	TweenService:Create(loadingFrame, TweenInfo.new(0.5), {BackgroundTransparency = 1}):Play()
+-- Código seguro
+	task.wait(0.5)
+	loadingFrame:Destroy()
+end)
+
+-- ===============================
+-- UI principal
+-- ===============================
+-- Có
